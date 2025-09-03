@@ -1,2 +1,3 @@
 # Resumo-do-Lab.
 Este repositório contém o resumo das lições aprendidas durante o desenvolvimento do Lab. na DIO.
+Perfeito!. Muito aprendizado por hoje mas, queria destacar em primeira mão o conhecimento sobre o Portal Azure, o qual eu não tinha nenhum conhecumento. Além disso, as funcionalizadas ali disponibilizadas, por sua quantidade e qualidade, precisarei de um pouco mais de muito tempo para conhecê-las e colocá-las em prática. Mas, estou me familiarizando com o portal e, aos poucos, personalizando-o para ficar com a minha cara. Como sou um "Marinheiro de Primeira Viagem" na área de tecnologia, estou muito me encantando, e tendo cada vez mais a certeza de que fiz uma boa escolha na minha trasição de carreira.
